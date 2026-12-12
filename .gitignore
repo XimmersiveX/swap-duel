@@ -1,0 +1,11 @@
+notes
+CLAUDE.local.md
+node_modules
+dist
+dist-server
+
+.claude/worktrees/
+scratch
+.env
+# An old place for private deploy settings: never committed.
+deploy/

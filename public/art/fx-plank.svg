@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="32" viewBox="0 0 64 32">
+<defs>
+<linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2a868"/><stop offset="0.5" stop-color="#b9793c"/><stop offset="1" stop-color="#7c4a1e"/></linearGradient>
+</defs>
+<polygon points="4,7 20,4 44,6 61,11 55,17 60,24 40,28 16,27 3,22 9,15" fill="#3a1e0a"/>
+<polygon points="7,9 20,6.5 44,8.5 57,12 52,17 56,22.5 40,25.5 16,24.5 6,20.5 12,15" fill="url(#pk)"/>
+<path d="M14 12L46 13M12 19L50 20" fill="none" stroke="#5c3414" stroke-opacity="0.7" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M10 10L42 9.6" fill="none" stroke="#ffe0b0" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

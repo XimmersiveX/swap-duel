@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="ch-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b274"/><stop offset="0.45" stop-color="#c98444"/><stop offset="1" stop-color="#9a5a26"/></linearGradient>
+<linearGradient id="ch-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743a"/><stop offset="1" stop-color="#7d4419"/></linearGradient>
+<linearGradient id="ch-gold" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#fff8b8"/><stop offset="0.35" stop-color="#ffd42a"/><stop offset="0.75" stop-color="#f2a100"/><stop offset="1" stop-color="#b86a00"/></linearGradient>
+<linearGradient id="ch-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#3d1f08" stop-opacity="0"/><stop offset="1" stop-color="#3d1f08" stop-opacity="0.42"/></linearGradient>
+<path id="ch-shape" d="M12 62V44Q12 15 41 15H87Q116 15 116 44V62H111V104Q111 113 102 113H26Q17 113 17 104V62Z"/>
+<clipPath id="ch-clip"><use href="#ch-shape"/></clipPath>
+</defs>
+<use href="#ch-shape" y="4" fill="#3d1f08" stroke="#3d1f08" stroke-width="5" stroke-linejoin="round"/>
+<g clip-path="url(#ch-clip)">
+<rect x="8" y="10" width="112" height="52" fill="url(#ch-lid)"/>
+<rect x="8" y="62" width="112" height="56" fill="url(#ch-wood)"/>
+<path d="M12 31H116M12 46H116" stroke="#7d4419" stroke-opacity="0.75" stroke-width="2.2"/>
+<path d="M12 33H116M12 48H116" stroke="#f3c184" stroke-opacity="0.4" stroke-width="1.4"/>
+<path d="M17 80H111M17 96H111" stroke="#5a2f10" stroke-width="2.4"/>
+<path d="M17 82.2H111M17 98.2H111" stroke="#d9964f" stroke-opacity="0.35" stroke-width="1.4"/>
+<path d="M46 24H60M70 39H84M48 88H58M72 104H84M50 72H62" stroke="#5a2f10" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="17" y="62" width="94" height="7" fill="#3d1f08" opacity="0.35"/>
+<path d="M24 10H40V118H24Z M88 10H104V118H88Z" fill="url(#ch-gold)" stroke="#6e3a00" stroke-width="3"/>
+<path d="M27.5 16V112M91.5 16V112" stroke="#fff" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+<rect x="8" y="52" width="112" height="12" fill="url(#ch-gold)" stroke="#6e3a00" stroke-width="3"/>
+<path d="M14 55.5H114" stroke="#fff" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="32" cy="28" r="2.6" fill="#8a4a00"/><circle cx="31.3" cy="27.2" r="1.1" fill="#fff8b8"/><circle cx="96" cy="28" r="2.6" fill="#8a4a00"/><circle cx="95.3" cy="27.2" r="1.1" fill="#fff8b8"/><circle cx="32" cy="42" r="2.6" fill="#8a4a00"/><circle cx="31.3" cy="41.2" r="1.1" fill="#fff8b8"/><circle cx="96" cy="42" r="2.6" fill="#8a4a00"/><circle cx="95.3" cy="41.2" r="1.1" fill="#fff8b8"/><circle cx="32" cy="76" r="2.6" fill="#8a4a00"/><circle cx="31.3" cy="75.2" r="1.1" fill="#fff8b8"/><circle cx="96" cy="76" r="2.6" fill="#8a4a00"/><circle cx="95.3" cy="75.2" r="1.1" fill="#fff8b8"/><circle cx="32" cy="102" r="2.6" fill="#8a4a00"/><circle cx="31.3" cy="101.2" r="1.1" fill="#fff8b8"/><circle cx="96" cy="102" r="2.6" fill="#8a4a00"/><circle cx="95.3" cy="101.2" r="1.1" fill="#fff8b8"/>
+<rect x="8" y="10" width="112" height="108" fill="url(#ch-shade)"/>
+<path d="M17 58V44Q17 20 41 20H92" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+</g>
+<use href="#ch-shape" fill="none" stroke="#3d1f08" stroke-width="5" stroke-linejoin="round"/>
+<path d="M51 48H77V70Q77 82 64 86Q51 82 51 70Z" fill="url(#ch-gold)" stroke="#3d1f08" stroke-width="4" stroke-linejoin="round"/>
+<path d="M55.5 52.5H72" stroke="#fff" stroke-opacity="0.8" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="64" cy="63" r="4.6" fill="#3d1f08"/><path d="M61.6 64L60.4 75H67.6L66.4 64Z" fill="#3d1f08"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="bl-body" cx="0.5" cy="0.46" r="0.78"><stop offset="0" stop-color="#fbffb0"/><stop offset="0.45" stop-color="#d0f562"/><stop offset="0.85" stop-color="#8ddc3e"/><stop offset="1" stop-color="#5cc238"/></radialGradient>
+<linearGradient id="bl-bevel" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="0.45" stop-color="#f4ffc0" stop-opacity="0.25"/><stop offset="1" stop-color="#0f4a24" stop-opacity="0.7"/></linearGradient>
+<radialGradient id="bl-petal" cx="0.5" cy="0.8" r="0.9"><stop offset="0" stop-color="#ff7fb4"/><stop offset="0.45" stop-color="#ffb3d4"/><stop offset="1" stop-color="#fff0f7"/></radialGradient>
+<radialGradient id="bl-eye" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#fff6b0"/><stop offset="0.6" stop-color="#ffd23a"/><stop offset="1" stop-color="#f29a12"/></radialGradient>
+<radialGradient id="bl-sun"><stop offset="0" stop-color="#fffde0" stop-opacity="0.85"/><stop offset="0.6" stop-color="#f4ff9a" stop-opacity="0.3"/><stop offset="1" stop-color="#c8f060" stop-opacity="0"/></radialGradient>
+<path id="bl-shape" d="M27 7H101Q121 7 121 27V101Q121 121 101 121H27Q7 121 7 101V27Q7 7 27 7Z"/>
+<clipPath id="bl-clip"><use href="#bl-shape"/></clipPath>
+<path id="bl-p" d="M0 -5C-17 -13 -18 -34 0 -41C18 -34 17 -13 0 -5Z"/>
+<g id="bl-flower"><use href="#bl-p"/><use href="#bl-p" transform="rotate(72)"/><use href="#bl-p" transform="rotate(144)"/><use href="#bl-p" transform="rotate(216)"/><use href="#bl-p" transform="rotate(288)"/></g>
+<ellipse id="bl-d" cx="0" cy="-9" rx="3.7" ry="7.4"/>
+<g id="bl-daisy"><use href="#bl-d"/><use href="#bl-d" transform="rotate(45)"/><use href="#bl-d" transform="rotate(90)"/><use href="#bl-d" transform="rotate(135)"/><use href="#bl-d" transform="rotate(180)"/><use href="#bl-d" transform="rotate(225)"/><use href="#bl-d" transform="rotate(270)"/><use href="#bl-d" transform="rotate(315)"/></g>
+<path id="bl-blades" d="M56 23Q57 15 53 10Q60 15 60 23ZM66 23Q68 14 74 11Q70 17 70 23ZM23 60Q15 59 10 63Q16 57 23 56ZM23 72Q14 73 11 79Q14 70 23 68ZM105 58Q113 56 118 60Q112 54 105 54ZM105 70Q114 70 117 76Q114 67 105 66ZM58 105Q57 113 52 118Q61 113 62 105ZM68 105Q70 113 76 116Q72 110 72 105Z"/>
+</defs>
+<use href="#bl-shape" y="3" fill="#1d6a2a" stroke="#1d6a2a" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#bl-clip)">
+<use href="#bl-shape" fill="url(#bl-body)"/>
+<path d="M-6 52L52 -6H78L-6 78Z" fill="#fff" opacity="0.16"/>
+<use href="#bl-shape" fill="none" stroke="url(#bl-bevel)" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="64" cy="64" r="58" fill="url(#bl-sun)"/>
+<use href="#bl-blades" x="1.2" y="1.6" fill="#1f6a2c" opacity="0.55"/>
+<use href="#bl-blades" fill="#f2ffb0"/>
+<g transform="translate(28 28) scale(1.22)"><circle r="16.5" cy="1.5" fill="#1f6a2c" opacity="0.5"/><use href="#bl-daisy" fill="#ffffff" stroke="#d6e6c0" stroke-width="0.8"/><circle r="5.2" fill="#f29a12"/><circle r="4.2" cx="-0.5" cy="-0.6" fill="#ffd84a"/></g>
+<g transform="translate(100 100) scale(1.22) rotate(22)"><circle r="16.5" cy="1.5" fill="#1f6a2c" opacity="0.5"/><use href="#bl-daisy" fill="#ffffff" stroke="#d6e6c0" stroke-width="0.8"/><circle r="5.2" fill="#f29a12"/><circle r="4.2" cx="-0.5" cy="-0.6" fill="#ffd84a"/></g>
+<g transform="translate(100 28) scale(1.12) rotate(15)"><circle r="16.5" cy="1.5" fill="#1f6a2c" opacity="0.5"/><use href="#bl-daisy" fill="#ffb8da" stroke="#e85c9c" stroke-width="0.9"/><circle r="5.2" fill="#f29a12"/><circle r="4.2" cx="-0.5" cy="-0.6" fill="#fff0a0"/></g>
+<g transform="translate(28 100) scale(1.12) rotate(-12)"><circle r="16.5" cy="1.5" fill="#1f6a2c" opacity="0.5"/><use href="#bl-daisy" fill="#ffb8da" stroke="#e85c9c" stroke-width="0.9"/><circle r="5.2" fill="#f29a12"/><circle r="4.2" cx="-0.5" cy="-0.6" fill="#fff0a0"/></g>
+<g transform="translate(64 64) rotate(-8)">
+<use href="#bl-flower" x="1.6" y="2.4" fill="#1f6a2c" opacity="0.55"/>
+<use href="#bl-flower" fill="url(#bl-petal)" stroke="#d94a8c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M0 -12V-30" stroke="#ff8fc0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<path d="M0 -12V-30" transform="rotate(72)" stroke="#ff8fc0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<path d="M0 -12V-30" transform="rotate(144)" stroke="#ff8fc0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<path d="M0 -12V-30" transform="rotate(216)" stroke="#ff8fc0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<path d="M0 -12V-30" transform="rotate(288)" stroke="#ff8fc0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<circle r="11.5" cx="0.8" cy="1.2" fill="#b0541a" opacity="0.6"/>
+<circle r="11" fill="url(#bl-eye)" stroke="#c9720a" stroke-width="1.6"/>
+<g fill="#c9720a"><circle cx="-4" cy="2" r="1.3"/><circle cx="3.5" cy="4" r="1.3"/><circle cx="2" cy="-4" r="1.3"/><circle cx="-3" cy="-4.5" r="1.1"/></g>
+</g>
+</g>
+<use href="#bl-shape" fill="none" stroke="#1d6a2a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M27 11.5H101Q116.500 11.500 116.500 27V101Q116.500 116.500 101 116.500H27Q11.500 116.500 11.500 101V27Q11.500 11.500 27 11.500Z" fill="none" stroke="#fffbd6" stroke-width="5" stroke-linejoin="round"/>
+</svg>

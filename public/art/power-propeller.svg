@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="pp-blade" gradientUnits="userSpaceOnUse" x1="38" y1="12" x2="88" y2="56"><stop offset="0" stop-color="#eafffb"/><stop offset="0.3" stop-color="#58f2de"/><stop offset="0.68" stop-color="#12bcc2"/><stop offset="1" stop-color="#0a7396"/></linearGradient>
+<linearGradient id="pp-edge" gradientUnits="userSpaceOnUse" x1="38" y1="12" x2="88" y2="56"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#bafff2" stop-opacity="0.6"/></linearGradient>
+<linearGradient id="pp-gloss" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.92"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0.18"/></linearGradient>
+<radialGradient id="pp-hub" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff6b0"/><stop offset="0.45" stop-color="#ffc62a"/><stop offset="1" stop-color="#b86a00"/></radialGradient>
+<radialGradient id="pp-gem" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffb0c0"/><stop offset="0.5" stop-color="#ff3558"/><stop offset="1" stop-color="#a50a30"/></radialGradient>
+<radialGradient id="pp-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<path id="pp-b" d="M64 64C37 58 26 29 46 9Q54 1 63 6C92 18 98 50 64 64Z"/>
+<clipPath id="pp-clip"><use href="#pp-b"/></clipPath>
+<g id="pp-one">
+<use href="#pp-b" fill="url(#pp-blade)"/>
+<g clip-path="url(#pp-clip)">
+<path d="M64 64C83 50 86 28 63 6C92 18 98 50 64 64Z" fill="#053b52" opacity="0.3"/>
+<use href="#pp-b" fill="none" stroke="url(#pp-edge)" stroke-width="9" stroke-linejoin="round"/>
+<ellipse cx="48" cy="30" rx="9" ry="19" transform="rotate(14 48 30)" fill="url(#pp-gloss)" opacity="0.75"/>
+<ellipse cx="46" cy="21" rx="5.5" ry="3" transform="rotate(-58 46 21)" fill="url(#pp-spec)"/>
+</g>
+<use href="#pp-b" fill="none" stroke="#053b52" stroke-width="4" stroke-linejoin="round"/>
+</g>
+</defs>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="36 83.4" stroke-linecap="round" transform="rotate(-22 64 64)"/>
+<g fill="#053b52" stroke="#053b52" stroke-width="4" stroke-linejoin="round" transform="translate(0 3.5)">
+<use href="#pp-b"/><use href="#pp-b" transform="rotate(120 64 64)"/><use href="#pp-b" transform="rotate(240 64 64)"/>
+</g>
+<use href="#pp-one"/><use href="#pp-one" transform="rotate(120 64 64)"/><use href="#pp-one" transform="rotate(240 64 64)"/>
+<circle cx="64" cy="66.5" r="17" fill="#5a2c00"/>
+<circle cx="64" cy="64" r="17" fill="url(#pp-hub)" stroke="#5a2c00" stroke-width="4"/>
+<circle cx="64" cy="64" r="8.5" fill="url(#pp-gem)" stroke="#6e0a24" stroke-width="2.5"/>
+<ellipse cx="61" cy="61" rx="3.2" ry="2" transform="rotate(-35 61 61)" fill="#fff" opacity="0.9"/>
+<path d="M51.5 60A13 13 0 0 1 61 51.5" fill="none" stroke="#fff" stroke-opacity="0.85" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

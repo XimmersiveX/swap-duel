@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="rk-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#f3f5ff"/><stop offset="0.75" stop-color="#bcc5ee"/><stop offset="1" stop-color="#7882bf"/></linearGradient>
+<linearGradient id="rk-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa3a6"/><stop offset="0.32" stop-color="#ff4055"/><stop offset="0.75" stop-color="#d4153c"/><stop offset="1" stop-color="#8d082b"/></linearGradient>
+<linearGradient id="rk-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9adcff"/><stop offset="0.4" stop-color="#2f8fff"/><stop offset="1" stop-color="#1343b0"/></linearGradient>
+<linearGradient id="rk-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.5" stop-color="#ffc42e"/><stop offset="1" stop-color="#b56c00"/></linearGradient>
+<linearGradient id="rk-flame" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffd23a"/><stop offset="0.5" stop-color="#ff8a1a"/><stop offset="1" stop-color="#ff4a1a"/></linearGradient>
+<radialGradient id="rk-win" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#e2fcff"/><stop offset="0.5" stop-color="#4fd0f5"/><stop offset="1" stop-color="#1568c0"/></radialGradient>
+<linearGradient id="rk-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.92"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0.18"/></linearGradient>
+<radialGradient id="rk-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<path id="rk-shape" d="M40 36H76C98 36 115 50 123 64C115 78 98 92 76 92H40Q33 92 33 85V43Q33 36 40 36Z"/>
+<path id="rk-fin" d="M68 42L47 10Q37 2 32 14L35 48Z"/>
+<clipPath id="rk-clip"><use href="#rk-shape"/></clipPath>
+<clipPath id="rk-finclip"><use href="#rk-fin"/></clipPath>
+</defs>
+<path d="M37 42C21 44 10 55 3 64C10 73 21 84 37 86Z" fill="url(#rk-flame)" stroke="#7a1d00" stroke-width="4" stroke-linejoin="round"/>
+<path d="M37 50C26 51 18 59 13 64C18 69 26 77 37 78Z" fill="#ffe95a"/>
+<path d="M37 57C31 57.5 27 61 24 64C27 67 31 70.5 37 71Z" fill="#fff"/>
+<g id="rk-wing">
+<use href="#rk-fin" y="3" fill="#2a1238" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+<use href="#rk-fin" fill="url(#rk-red)"/>
+<g clip-path="url(#rk-finclip)">
+<path d="M46 13Q38 7 35.5 16L37 34" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+<path d="M66 42L47 14" fill="none" stroke="#7a0626" stroke-opacity="0.55" stroke-width="5"/>
+</g>
+<use href="#rk-fin" fill="none" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<g transform="matrix(1 0 0 -1 0 128)">
+<use href="#rk-fin" y="-3" fill="#2a1238" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+<use href="#rk-fin" fill="#c0123a"/>
+<g clip-path="url(#rk-finclip)">
+<path d="M46 13Q38 7 35.5 16L37 34" fill="none" stroke="#ff8d98" stroke-opacity="0.6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M66 42L47 14" fill="none" stroke="#5a0420" stroke-opacity="0.55" stroke-width="6"/>
+</g>
+<use href="#rk-fin" fill="none" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<use href="#rk-shape" y="4" fill="#2a1238" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#rk-clip)">
+<rect x="28" y="32" width="100" height="64" fill="url(#rk-body)"/>
+<path d="M93 32Q101 64 93 96H130V32Z" fill="url(#rk-red)"/>
+<rect x="33" y="32" width="9" height="64" fill="#5b6088"/>
+<path d="M46 32Q52 64 46 96H56Q62 64 56 32Z" fill="url(#rk-blue)"/>
+<path d="M93 32Q101 64 93 96" fill="none" stroke="#2a1238" stroke-opacity="0.45" stroke-width="2"/>
+<path d="M28 78H130V96H28Z" fill="#2a1238" opacity="0.2"/>
+<path d="M42 87.5H76C93 87.5 106 80 114 71" fill="none" stroke="#dfe6ff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 44.5H76C92 44.5 104 50 112 58" fill="none" stroke="url(#rk-gloss)" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="103" cy="52" rx="7" ry="3.6" transform="rotate(28 103 52)" fill="url(#rk-spec)"/>
+</g>
+<circle cx="76" cy="64" r="15" fill="url(#rk-gold)" stroke="#2a1238" stroke-width="3.5"/>
+<circle cx="76" cy="64" r="9.5" fill="url(#rk-win)" stroke="#2a1238" stroke-width="3"/>
+<ellipse cx="72.5" cy="60" rx="4" ry="2.5" transform="rotate(-35 72.5 60)" fill="#fff" opacity="0.95"/>
+<use href="#rk-shape" fill="none" stroke="#2a1238" stroke-width="4" stroke-linejoin="round"/>
+</svg>

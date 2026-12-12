@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="yel-body" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#fff27a"/><stop offset="0.3" stop-color="#ffd21a"/><stop offset="0.7" stop-color="#ffa000"/><stop offset="1" stop-color="#cc6200"/></linearGradient>
+<linearGradient id="yel-bevel" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.42" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="#7a3400" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="yel-table" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="yel-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="yel-vol" cx="0.33" cy="0.25" r="0.85"><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="0.28" stop-color="#fff" stop-opacity="0.14"/><stop offset="0.52" stop-color="#cc6200" stop-opacity="0"/><stop offset="0.8" stop-color="#cc6200" stop-opacity="0.42"/><stop offset="1" stop-color="#7a3400" stop-opacity="0.78"/></radialGradient>
+<linearGradient id="yel-rim" x1="0.2" y1="0.1" x2="0.8" y2="0.95"><stop offset="0.5" stop-color="#fff27a" stop-opacity="0"/><stop offset="0.85" stop-color="#fff27a" stop-opacity="0.75"/><stop offset="1" stop-color="#fff27a" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="yel-gloss" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.42"/><stop offset="1" stop-color="#fff" stop-opacity="0.2"/></linearGradient>
+<mask id="yel-in"><use href="#yel-shape" fill="#fff" stroke="#000" stroke-width="17" stroke-linejoin="round"/></mask>
+<path id="yel-shape" d="M45.8 39.9L60.4 13.6Q64 7 67.6 13.6L82.2 39.9L82.2 39.9L111.8 45.6Q119.2 47.1 114 52.6L93.5 74.6L93.5 74.6L97.2 104.5Q98.1 111.9 91.3 108.7L64 96L64 96L36.7 108.7Q29.9 111.9 30.8 104.5L34.5 74.6L34.5 74.6L14 52.6Q8.8 47.1 16.2 45.6L45.8 39.9Z"/>
+<clipPath id="yel-clip"><use href="#yel-shape"/></clipPath>
+</defs>
+<use href="#yel-shape" y="4" fill="#7a3400" stroke="#7a3400" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#yel-clip)">
+<use href="#yel-shape" fill="url(#yel-body)"/>
+<polygon points="64,65 64,-10.4 87.7,32.4" fill="#cc6200" opacity="0.13"/>
+<polygon points="64,65 87.7,32.4 135.7,41.7" fill="#fff" opacity="0.2"/>
+<polygon points="64,65 135.7,41.7 102.3,77.5" fill="#cc6200" opacity="0.5"/>
+<polygon points="64,65 102.3,77.5 108.3,126" fill="#cc6200" opacity="0.19"/>
+<polygon points="64,65 108.3,126 64,105.3" fill="#cc6200" opacity="0.18"/>
+<polygon points="64,65 64,105.3 19.7,126" fill="#cc6200" opacity="0.5"/>
+<polygon points="64,65 19.7,126 25.7,77.5" fill="#fff" opacity="0.2"/>
+<polygon points="64,65 25.7,77.5 -7.7,41.7" fill="#cc6200" opacity="0.11"/>
+<polygon points="64,65 -7.7,41.7 40.3,32.4" fill="#fff" opacity="0.22"/>
+<polygon points="64,65 40.3,32.4 64,-10.4" fill="#fff" opacity="0.23"/>
+<path d="M64 65L64 7M64 65L82.2 39.9M64 65L119.2 47.1M64 65L93.5 74.6M64 65L98.1 111.9M64 65L64 96M64 65L29.9 111.9M64 65L34.5 74.6M64 65L8.8 47.1M64 65L45.8 39.9" fill="none" stroke="#fff" stroke-opacity="0.26" stroke-width="1.5" stroke-linecap="round"/>
+<use href="#yel-shape" fill="url(#yel-vol)"/>
+<use href="#yel-shape" fill="none" stroke="url(#yel-bevel)" stroke-width="11" stroke-linejoin="round"/>
+<use href="#yel-shape" fill="none" stroke="url(#yel-rim)" stroke-width="6" stroke-linejoin="round"/>
+<ellipse cx="56" cy="36" rx="36" ry="24" transform="rotate(-18 56 36)" fill="url(#yel-gloss)" opacity="0.62" mask="url(#yel-in)"/>
+<ellipse cx="47" cy="44" rx="7.5" ry="4.1" transform="rotate(-32 47 44)" fill="url(#yel-spec)"/>
+</g>
+<use href="#yel-shape" fill="none" stroke="#7a3400" stroke-width="4" stroke-linejoin="round"/>
+</svg>

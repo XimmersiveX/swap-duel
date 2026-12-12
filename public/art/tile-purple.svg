@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="pur-body" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#f6dcff"/><stop offset="0.3" stop-color="#cd8cff"/><stop offset="0.7" stop-color="#9d4cf2"/><stop offset="1" stop-color="#6a25bd"/></linearGradient>
+<linearGradient id="pur-bevel" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.42" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="#431489" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="pur-table" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="pur-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="pur-vol" cx="0.33" cy="0.25" r="0.85"><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="0.28" stop-color="#fff" stop-opacity="0.14"/><stop offset="0.52" stop-color="#6a25bd" stop-opacity="0"/><stop offset="0.8" stop-color="#6a25bd" stop-opacity="0.42"/><stop offset="1" stop-color="#431489" stop-opacity="0.78"/></radialGradient>
+<linearGradient id="pur-rim" x1="0.2" y1="0.1" x2="0.8" y2="0.95"><stop offset="0.5" stop-color="#f6dcff" stop-opacity="0"/><stop offset="0.85" stop-color="#f6dcff" stop-opacity="0.75"/><stop offset="1" stop-color="#f6dcff" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="pur-gloss" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.42"/><stop offset="1" stop-color="#fff" stop-opacity="0.2"/></linearGradient>
+<mask id="pur-in"><use href="#pur-shape" fill="#fff" stroke="#000" stroke-width="17" stroke-linejoin="round"/></mask>
+<path id="pur-shape" d="M82 10A53 53 0 1 0 115 80A39.5 31.0 64.8 1 1 82 10Z"/>
+<clipPath id="pur-clip"><use href="#pur-shape"/></clipPath>
+</defs>
+<use href="#pur-shape" y="4" fill="#431489" stroke="#431489" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#pur-clip)">
+<use href="#pur-shape" fill="url(#pur-body)"/>
+<polygon points="82,10 82,10 43.2,8.5 57,14.1" fill="#fff" opacity="0.26"/>
+<polygon points="82,10 82,10 72.3,20.2 57,14.1" fill="#6a25bd" opacity="0.44"/>
+<polygon points="57,14.1 43.2,8.5 12.4,31.6 40.3,33" fill="#fff" opacity="0.4"/>
+<polygon points="57,14.1 72.3,20.2 65.2,32.8 40.3,33" fill="#6a25bd" opacity="0.52"/>
+<polygon points="40.3,33 12.4,31.6 3.2,68.8 37.3,59" fill="#fff" opacity="0.24"/>
+<polygon points="40.3,33 65.2,32.8 65.1,50.2 37.3,59" fill="#6a25bd" opacity="0.28"/>
+<polygon points="37.3,59 3.2,68.8 19.5,103.4 48.7,83.3" fill="#fff" opacity="0.11"/>
+<polygon points="37.3,59 65.1,50.2 73.2,67.4 48.7,83.3" fill="#6a25bd" opacity="0.15"/>
+<polygon points="48.7,83.3 19.5,103.4 54,119.9 70.7,97.6" fill="#6a25bd" opacity="0.27"/>
+<polygon points="48.7,83.3 73.2,67.4 86.8,78.5 70.7,97.6" fill="#fff" opacity="0.14"/>
+<polygon points="70.7,97.6 54,119.9 91.4,110.9 95.9,96.6" fill="#6a25bd" opacity="0.4"/>
+<polygon points="70.7,97.6 86.8,78.5 100.9,81 95.9,96.6" fill="#fff" opacity="0.22"/>
+<polygon points="95.9,96.6 91.4,110.9 115,80 115,80" fill="#6a25bd" opacity="0.54"/>
+<polygon points="95.9,96.6 100.9,81 115,80 115,80" fill="#fff" opacity="0.38"/>
+<path d="M82 10L57 14.1M57 14.1L40.3 33M40.3 33L37.3 59M37.3 59L48.7 83.3M48.7 83.3L70.7 97.6M70.7 97.6L95.9 96.6M95.9 96.6L115 80M57 14.1L50.1 11.3M57 14.1L64.7 17.2M40.3 33L26.3 32.3M40.3 33L52.7 32.9M37.3 59L20.2 63.9M37.3 59L51.2 54.6M48.7 83.3L34.1 93.4M48.7 83.3L61 75.4M70.7 97.6L62.3 108.7M70.7 97.6L78.7 88M95.9 96.6L93.6 103.8M95.9 96.6L98.4 88.8" fill="none" stroke="#fff" stroke-opacity="0.26" stroke-width="1.5" stroke-linecap="round"/>
+<use href="#pur-shape" fill="url(#pur-vol)"/>
+<use href="#pur-shape" fill="none" stroke="url(#pur-bevel)" stroke-width="11" stroke-linejoin="round"/>
+<use href="#pur-shape" fill="none" stroke="url(#pur-rim)" stroke-width="6" stroke-linejoin="round"/>
+<ellipse cx="36" cy="46" rx="24" ry="42" transform="rotate(18 36 46)" fill="url(#pur-gloss)" opacity="0.8" mask="url(#pur-in)"/>
+<ellipse cx="28" cy="41" rx="8.25" ry="4.51" transform="rotate(-32 28 41)" fill="url(#pur-spec)"/>
+</g>
+<use href="#pur-shape" fill="none" stroke="#431489" stroke-width="4" stroke-linejoin="round"/>
+</svg>

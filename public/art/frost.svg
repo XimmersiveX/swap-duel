@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="fr-fill" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.34"/><stop offset="0.5" stop-color="#d8f2ff" stop-opacity="0.1"/><stop offset="1" stop-color="#9fd8ff" stop-opacity="0.3"/></linearGradient>
+<radialGradient id="fr-edge" cx="0.5" cy="0.54" r="0.7"><stop offset="0.62" stop-color="#fff" stop-opacity="0"/><stop offset="0.86" stop-color="#eaf8ff" stop-opacity="0.42"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></radialGradient>
+<linearGradient id="fr-rim" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#d4f0ff"/><stop offset="1" stop-color="#8ccdfa"/></linearGradient>
+<linearGradient id="fr-snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#eef9ff"/><stop offset="1" stop-color="#9fd2f7"/></linearGradient>
+<path id="fr-shape" d="M29 9H100L120 28V99L101 120H30L8 100V29Z"/>
+<clipPath id="fr-clip"><use href="#fr-shape"/></clipPath>
+<path id="fr-flake" d="M0-11V11M-9.5-5.5L9.5 5.5M-9.5 5.5L9.5-5.5M-3-8.5L0-6L3-8.5M-3 8.5L0 6L3 8.5M-8.9-1.7L-5.2-3L-5.9-6.8M8.9 1.7L5.2 3L5.9 6.8M-8.9 1.7L-5.2 3L-5.9 6.8M8.9-1.7L5.2-3L5.9-6.8"/>
+</defs>
+<g clip-path="url(#fr-clip)">
+<rect width="128" height="128" fill="url(#fr-fill)"/>
+<rect width="128" height="128" fill="url(#fr-edge)"/>
+<polygon points="8,29 29,9 46,24 24,46" fill="#fff" opacity="0.3"/>
+<polygon points="100,9 120,28 104,44 86,24" fill="#fff" opacity="0.14"/>
+<polygon points="120,99 101,120 84,104 104,84" fill="#7cc4f7" opacity="0.34"/>
+<polygon points="8,100 30,120 44,104 24,84" fill="#fff" opacity="0.16"/>
+<path d="M-6 70L70 -6H88L-6 88Z" fill="#fff" opacity="0.13"/>
+<path d="M-6 108L108 -6H115L-6 115Z" fill="#fff" opacity="0.1"/>
+<path d="M24 46V84L44 104H84L104 84V44" fill="none" stroke="#fff" stroke-opacity="0.36" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M8 29L24 46M120 28L104 44M120 99L104 84M8 100L24 84M30 120L44 104M101 120L84 104" stroke="#fff" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
+<use href="#fr-shape" fill="none" stroke="url(#fr-rim)" stroke-width="11" stroke-linejoin="round"/>
+</g>
+<use href="#fr-shape" fill="none" stroke="#2a6cc2" stroke-width="2.6" stroke-linejoin="round"/>
+<g transform="translate(101 100)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<use href="#fr-flake" stroke="#2a6cc2" stroke-width="6.4"/>
+<use href="#fr-flake" stroke="#fff" stroke-width="3"/>
+</g>
+<path d="M5 25Q3 12 16 10Q23 3 36 6Q49 1 63 5Q77 1 90 6Q104 3 111 10Q125 12 123 25Q124 31 117 30L112 30L108 49L103 29Q96 26 89 29L85 29L81 40L76 28Q65 24 55 28L51 29L46 50L40 29Q33 26 27 29L23 29L20 42L15 30Q6 33 5 25Z" fill="url(#fr-snow)" stroke="#2a6cc2" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M12 21Q11 14 19 14M30 10Q37 7 45 9M60 8Q68 6 76 8M92 10Q100 8 106 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M44.5 32L45.8 44M106.5 32L108 44M19 32L20 37M80 31L81 35" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

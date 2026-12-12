@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="hs-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c4"/><stop offset="0.5" stop-color="#f0bd52"/><stop offset="1" stop-color="#c98318"/></linearGradient>
+<linearGradient id="hs-teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ffcf0"/><stop offset="0.5" stop-color="#1fd0d6"/><stop offset="1" stop-color="#0a86b8"/></linearGradient>
+<linearGradient id="hs-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6f3ff"/></linearGradient>
+<radialGradient id="hs-lumen" cx="0.5" cy="0.4" r="0.7"><stop offset="0" stop-color="#8ffcf0"/><stop offset="0.6" stop-color="#1fd0d6"/><stop offset="1" stop-color="#0a5c9c"/></radialGradient>
+<path id="hs-roof" d="M4 16Q4 9 11 9H53Q60 9 60 16V25A7 7 0 0 1 46 25A7 7 0 0 1 32 25A7 7 0 0 1 18 25A7 7 0 0 1 4 25Z"/>
+<clipPath id="hs-clip"><use href="#hs-roof"/></clipPath>
+</defs>
+<rect x="10" y="26" width="44" height="33" rx="6" fill="#7a4a14" stroke="#12072f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="10" y="23" width="44" height="33" rx="6" fill="url(#hs-wall)" stroke="#12072f" stroke-width="2.400"/>
+<rect x="17" y="36" width="30" height="15" rx="4" fill="#170e4e" stroke="#12072f" stroke-width="2.400"/>
+<rect x="18.500" y="37.500" width="27" height="4" rx="2" fill="#fff" opacity="0.12"/>
+<circle cx="32" cy="43.500" r="5.600" fill="#dbe6ff" stroke="#5a66b4" stroke-width="1"/>
+<circle cx="32" cy="43.500" r="3.900" fill="url(#hs-lumen)"/>
+<path d="M32 40.300Q32.600 42.900 35.200 43.500Q32.600 44.100 32 46.700Q31.400 44.100 28.800 43.500Q31.400 42.900 32 40.300Z" fill="#fff"/>
+<use href="#hs-roof" y="3.500" fill="#0a4f7c" stroke="#12072f" stroke-width="3" stroke-linejoin="round"/>
+<g clip-path="url(#hs-clip)">
+<rect x="4" y="9" width="14" height="24" fill="url(#hs-teal)"/>
+<rect x="18" y="9" width="14" height="24" fill="url(#hs-cream)"/>
+<rect x="32" y="9" width="14" height="24" fill="url(#hs-teal)"/>
+<rect x="46" y="9" width="14" height="24" fill="url(#hs-cream)"/>
+<rect x="4" y="9" width="56" height="4" fill="#fff" opacity="0.5"/>
+<path d="M4 25h56" stroke="#063f7c" stroke-opacity="0.22" stroke-width="2"/>
+</g>
+<use href="#hs-roof" fill="none" stroke="#12072f" stroke-width="2.400" stroke-linejoin="round"/>
+</svg>

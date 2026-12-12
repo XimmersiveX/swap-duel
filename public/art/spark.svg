@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="sp-glow"><stop offset="0" stop-color="#fff6c8" stop-opacity="0.9"/><stop offset="0.35" stop-color="#ffd84a" stop-opacity="0.45"/><stop offset="1" stop-color="#ffb81a" stop-opacity="0"/></radialGradient>
+<radialGradient id="sp-star"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#fffbe0"/><stop offset="1" stop-color="#ffd84a"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="54" fill="url(#sp-glow)"/>
+<path d="M64 26Q66.5 61.5 102 64Q66.5 66.5 64 102Q61.5 66.5 26 64Q61.5 61.5 64 26Z" fill="#fff3b0" opacity="0.95" transform="rotate(45 64 64)"/>
+<path d="M64 8Q69 59 120 64Q69 69 64 120Q59 69 8 64Q59 59 64 8Z" fill="url(#sp-star)"/>
+<circle cx="64" cy="64" r="9" fill="#fff"/>
+</svg>

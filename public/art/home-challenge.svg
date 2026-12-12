@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="hc-page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf0"/><stop offset="0.65" stop-color="#ffefc2"/><stop offset="1" stop-color="#f3cd84"/></linearGradient>
+<linearGradient id="hc-flap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe9b0"/></linearGradient>
+<radialGradient id="hc-seal" cx="0.42" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffb3c1"/><stop offset="0.45" stop-color="#ff4d6d"/><stop offset="1" stop-color="#c2173f"/></radialGradient>
+<clipPath id="hc-clip"><rect x="5" y="12" width="54" height="38" rx="8"/></clipPath>
+</defs>
+<rect x="5" y="16" width="54" height="38" rx="8" fill="#7a4a14" stroke="#12072f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="5" y="12" width="54" height="38" rx="8" fill="url(#hc-page)"/>
+<g clip-path="url(#hc-clip)">
+<path d="M5 50L25 32M59 50L39 32" fill="none" stroke="#d9a548" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+<rect x="5" y="44" width="54" height="6" fill="#c98318" opacity="0.22"/>
+<path d="M3 13H61L35.500 35.500Q32 38.500 28.500 35.500Z" fill="#b87818" opacity="0.45" transform="translate(0 2)"/>
+<path d="M3 11H61L35.500 35.500Q32 38.500 28.500 35.500Z" fill="url(#hc-flap)" stroke="#d9a548" stroke-width="1.500" stroke-linejoin="round"/>
+</g>
+<rect x="5" y="12" width="54" height="38" rx="8" fill="none" stroke="#12072f" stroke-width="2.400"/>
+<circle cx="32" cy="37.500" r="10.500" fill="#8a1232" stroke="#12072f" stroke-width="2.400"/>
+<circle cx="32" cy="35.500" r="10.500" fill="url(#hc-seal)" stroke="#12072f" stroke-width="2.400"/>
+<circle cx="32" cy="35.500" r="7.200" fill="none" stroke="#8a1232" stroke-opacity="0.45" stroke-width="1.400"/>
+<path d="M32 28.800Q33.300 34.200 38.700 35.500Q33.300 36.800 32 42.200Q30.700 36.800 25.300 35.500Q30.700 34.200 32 28.800Z" fill="#fff6d8" stroke="#8a1232" stroke-opacity="0.5" stroke-width="0.800"/>
+<path d="M25.200 31.500A8.500 8.500 0 0 1 31 27.200" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="1.800" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a1145" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Swap Duel" />
+    <meta name="description" content="A sparkling match-3 you can play in your browser." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <title>Swap Duel</title>
+  </head>
+  <body>
+    <div id="bg"><i class="aurora"></i></div>
+    <div id="stage"></div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="panel goals" id="goals"></div>
+        <div class="moves-badge"><span class="label">Moves</span><span id="moves">0</span></div>
+        <div class="panel scorebox">
+          <div class="label">Score</div>
+          <div id="score">0</div>
+          <div class="starbar"><div class="fill" id="starfill"></div><i class="s2"></i><i class="s3"></i></div>
+          <div class="stage-next" id="stage-next"></div>
+        </div>
+      </div>
+      <div class="tray" id="tray"></div>
+      <div class="hud-bottom">
+        <button class="round-btn" id="pause" aria-label="Pause">
+          <svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" /><rect x="14" y="5" width="4" height="14" rx="1.5" /></svg>
+        </button>
+        <div class="level-name" id="level-name"></div>
+        <div class="coin-pill"><img src="art/coin.svg" alt="" /><span id="hud-coins">0</span></div>
+      </div>
+    </div>
+
+    <!-- Home: the hub that opens first. A tile per place in the app, each showing its state (home.ts paints them). -->
+    <div id="home" class="screen hidden">
+      <header class="home-top">
+        <button class="coin-pill me-pill" id="me" aria-label="Profile"><span class="porthole" id="me-face"></span><b id="me-name"></b></button>
+        <div class="pills">
+          <div class="coin-pill"><img src="art/coin.svg" alt="" /><span id="home-coins">0</span></div>
+          <div class="coin-pill token-pill"><img src="art/token.svg" alt="" /><span id="home-tokens">0</span></div>
+        </div>
+        <button class="round-btn gear-btn" id="settings-home" aria-label="Settings">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="gear-gold" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#fffbd6" /><stop offset="0.35" stop-color="#ffd84a" /><stop offset="0.75" stop-color="#f2a510" /><stop offset="1" stop-color="#c47806" /></linearGradient>
+              <clipPath id="gear-clip"><path id="gear-shape" fill-rule="evenodd" clip-rule="evenodd" d="M28.3 13.9L28.8 7.2L35.2 7.2L35.7 13.9A18.5 18.5 0 0 1 42.2 16.6L47.2 12.2L51.8 16.8L47.4 21.8A18.5 18.5 0 0 1 50.1 28.3L56.8 28.8L56.8 35.2L50.1 35.7A18.5 18.5 0 0 1 47.4 42.2L51.8 47.2L47.2 51.8L42.2 47.4A18.5 18.5 0 0 1 35.7 50.1L35.2 56.8L28.8 56.8L28.3 50.1A18.5 18.5 0 0 1 21.8 47.4L16.8 51.8L12.2 47.2L16.6 42.2A18.5 18.5 0 0 1 13.9 35.7L7.2 35.2L7.2 28.8L13.9 28.3A18.5 18.5 0 0 1 16.6 21.8L12.2 16.8L16.8 12.2L21.8 16.6A18.5 18.5 0 0 1 28.3 13.9ZM32 23.8a8.2 8.2 0 1 0 0 16.4a8.2 8.2 0 1 0 0-16.4Z" /></clipPath>
+            </defs>
+            <use href="#gear-shape" y="3" fill="#5a2c00" stroke="#5a2c00" stroke-width="3.5" stroke-linejoin="round" />
+            <use href="#gear-shape" fill="url(#gear-gold)" stroke="#5a2c00" stroke-width="3.5" stroke-linejoin="round" />
+            <use href="#gear-shape" fill="url(#gear-gold)" />
+            <g clip-path="url(#gear-clip)">
+              <path d="M0 0H64V27C44 21 22 24 0 34Z" fill="#fff" opacity="0.32" />
+              <circle cx="32" cy="32" r="12.2" fill="none" stroke="#a85e00" stroke-opacity="0.45" stroke-width="2" />
+            </g>
+            <circle cx="20.5" cy="18.5" r="2.6" fill="#fff" opacity="0.9" />
+          </svg>
+        </button>
+      </header>
+      <div class="logo">
+        <div class="logo-gems">
+          <img src="art/tile-red.svg" alt="" /><img src="art/tile-yellow.svg" alt="" /><img src="art/tile-blue.svg" alt="" />
+        </div>
+        <h1><b>Swap</b><span>Duel</span></h1>
+        <p>Match. Blast. Win.</p>
+      </div>
+      <div class="tiles" id="tiles">
+        <button class="tile tile-play" id="play" aria-label="Play"></button>
+        <button class="tile tile-daily" id="daily">
+          <span class="tile-head"><span class="tile-art" id="daily-leaf"></span><span class="tile-text"><b class="tile-name">Daily</b><span class="tile-state" id="daily-state"></span></span></span>
+          <span class="tile-readout" id="daily-readout"></span>
+        </button>
+        <button class="tile tile-endless" id="endless">
+          <span class="tile-head"><img class="tile-art" src="art/endless.svg" alt="" /><span class="tile-text"><b class="tile-name">Endless</b><span class="tile-state" id="endless-state"></span></span></span>
+          <span class="tile-readout" id="endless-readout"></span>
+        </button>
+        <button class="tile tile-versus" id="two-players">
+          <span class="tile-head"><span class="tile-art duel" aria-hidden="true"><img src="art/tile-red.svg" alt="" /><img src="art/tile-blue.svg" alt="" /><i></i></span><span class="tile-text"><b class="tile-name">Multiplayer</b><span class="tile-state" id="two-players-state"></span></span></span>
+          <span class="tile-readout" id="two-players-readout"></span>
+        </button>
+        <button class="tile tile-challenges" id="challenges">
+          <span class="tile-head"><img class="tile-art" src="art/home-challenge.svg" alt="" /><span class="tile-text"><b class="tile-name">Challenges</b><span class="tile-state" id="challenges-state"></span></span></span>
+          <span class="tile-readout" id="challenges-readout"></span>
+        </button>
+        <button class="tile tile-shop" id="shop">
+          <span class="tile-head"><img class="tile-art" src="art/home-shop.svg" alt="" /><span class="tile-text"><b class="tile-name">Shop</b><span class="tile-state" id="shop-state"></span></span></span>
+          <span class="tile-readout" id="shop-readout"></span>
+        </button>
+        <button class="tile tile-stats" id="stats">
+          <span class="tile-head"><img class="tile-art" src="art/home-stats.svg" alt="" /><span class="tile-text"><b class="tile-name">Stats</b><span class="tile-state" id="stats-state"></span></span></span>
+          <span class="tile-readout" id="stats-readout"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- The world map, behind Play. -->
+    <div id="worlds" class="screen hidden">
+      <header class="home-top">
+        <button class="round-btn" id="map-back" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M14.500 5.500L8 12l6.500 6.500" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <div class="pills">
+          <div class="coin-pill"><img src="art/coin.svg" alt="" /><span id="map-coins">0</span></div>
+          <div class="coin-pill token-pill"><img src="art/token.svg" alt="" /><span id="map-tokens">0</span></div>
+        </div>
+      </header>
+      <div class="constellation" id="constellation" aria-hidden="true"></div>
+      <div class="world-bar">
+        <button class="world-arrow" id="world-prev" aria-label="Last world"><svg viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5" /></svg></button>
+        <div class="world-title"><b class="outline" id="world-name"></b><span class="world-stars outline" id="world-stars"></span><span class="world-dots" id="world-dots"></span></div>
+        <button class="world-arrow" id="world-next" aria-label="Next world"><svg viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5" /></svg></button>
+      </div>
+      <div class="map" id="map"></div>
+    </div>
+
+    <div id="vs" class="hidden">
+      <div class="vs-card vs-them" id="vs-them">
+        <div class="vs-name"></div>
+        <div class="vs-score outline">0</div>
+        <div class="vs-moves"></div>
+        <div class="vs-status"></div>
+      </div>
+      <div class="vs-turn outline" id="vs-turn"></div>
+      <div class="vs-card vs-you" id="vs-you">
+        <div class="vs-name"></div>
+        <div class="vs-score outline">0</div>
+        <div class="vs-moves"></div>
+        <div class="vs-status"></div>
+      </div>
+      <button class="round-btn" id="vs-menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" /><rect x="14" y="5" width="4" height="14" rx="1.5" /></svg>
+      </button>
+      <div class="vs-offline">Reconnecting…</div>
+    </div>
+
+    <div id="race" class="hidden">
+      <div class="race-top">
+        <button class="round-btn" id="race-menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" /><rect x="14" y="5" width="4" height="14" rx="1.5" /></svg>
+        </button>
+        <div class="race-who"><span id="race-them-name"></span><div class="race-bar"><i id="race-them-bar"></i></div></div>
+        <div class="race-timer outline" id="race-timer"></div>
+      </div>
+      <div id="race-them-area" class="race-them-area"></div>
+      <div class="race-mid">
+        <div class="race-goals" id="race-goals"></div>
+        <div class="race-incoming hidden" id="race-incoming"></div>
+      </div>
+      <div id="race-me-area" class="race-me-area"></div>
+      <div class="race-bottom"><div class="race-who"><span id="race-you-name"></span><div class="race-bar mine"><i id="race-you-bar"></i></div></div></div>
+      <div class="vs-offline">Reconnecting…</div>
+    </div>
+
+    <div id="modal" class="hidden"><div class="card" id="card"></div></div>
+    <div id="toast"></div>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="tk-rim" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#dbe6ff"/><stop offset="0.75" stop-color="#9aa9e6"/><stop offset="1" stop-color="#5a66b4"/></linearGradient>
+<radialGradient id="tk-face" cx="0.5" cy="0.5" r="0.62"><stop offset="0" stop-color="#8ffcf0"/><stop offset="0.45" stop-color="#1fd0d6"/><stop offset="0.85" stop-color="#0a86b8"/><stop offset="1" stop-color="#0a5c9c"/></radialGradient>
+<radialGradient id="tk-star" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fbffff"/><stop offset="1" stop-color="#c8fbff"/></radialGradient>
+<radialGradient id="tk-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="tk-clip"><circle cx="64" cy="62" r="50"/></clipPath>
+<clipPath id="tk-in"><circle cx="64" cy="62" r="35"/></clipPath>
+<path id="tk-ray" d="M64 30Q69.500 56.500 96 62Q69.500 67.500 64 94Q58.500 67.500 32 62Q58.500 56.500 64 30Z"/>
+</defs>
+<circle cx="64" cy="66" r="50" fill="#141a5e" stroke="#141a5e" stroke-width="5"/>
+<circle cx="64" cy="62" r="50" fill="url(#tk-rim)"/>
+<path d="M22 76A44 44 0 0 0 106 76A50 50 0 0 1 22 76Z" fill="#3d4a9c" opacity="0.35"/>
+<g fill="#4d5aa8" fill-opacity="0.7"><circle cx="107" cy="62" r="2.300"/><circle cx="101.200" cy="83.500" r="2.300"/><circle cx="85.500" cy="99.200" r="2.300"/><circle cx="64" cy="105" r="2.300"/><circle cx="42.500" cy="99.200" r="2.300"/><circle cx="26.800" cy="83.500" r="2.300"/><circle cx="21" cy="62" r="2.300"/><circle cx="26.800" cy="40.500" r="2.300"/><circle cx="42.500" cy="24.800" r="2.300"/><circle cx="64" cy="19" r="2.300"/><circle cx="85.500" cy="24.800" r="2.300"/><circle cx="101.200" cy="40.500" r="2.300"/></g>
+<circle cx="64" cy="63.500" r="36" fill="#27337e"/>
+<circle cx="64" cy="62" r="36" fill="url(#tk-face)" stroke="#27337e" stroke-width="2.500"/>
+<g clip-path="url(#tk-in)">
+<circle cx="64" cy="50" r="42" fill="none" stroke="#063f7c" stroke-opacity="0.3" stroke-width="10" transform="translate(0 22)"/>
+<path d="M33 76A34 34 0 0 0 95 76" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="2.500" stroke-linecap="round" transform="rotate(-25 64 62)"/>
+<use href="#tk-ray" fill="#d6fffb" opacity="0.5" transform="rotate(45 64 62) translate(64 62) scale(0.62) translate(-64 -62)"/>
+</g>
+<use href="#tk-ray" y="2.500" fill="#0a4f8c" stroke="#0a4f8c" stroke-width="3.500" stroke-linejoin="round"/>
+<use href="#tk-ray" fill="url(#tk-star)" stroke="#0a4f8c" stroke-width="3.500" stroke-linejoin="round"/>
+<circle cx="64" cy="62" r="6.500" fill="#fff"/>
+<g clip-path="url(#tk-clip)">
+<ellipse cx="37" cy="33" rx="16" ry="7" transform="rotate(-42 37 33)" fill="url(#tk-spec)" opacity="0.9"/>
+<circle cx="23" cy="56" r="3.500" fill="url(#tk-spec)" opacity="0.85"/>
+</g>
+<circle cx="64" cy="62" r="50" fill="none" stroke="#141a5e" stroke-width="5"/>
+</svg>

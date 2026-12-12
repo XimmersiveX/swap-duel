@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="sk-well" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0733"/><stop offset="0.55" stop-color="#1a1158"/><stop offset="1" stop-color="#2a1d7a"/></linearGradient>
+<radialGradient id="sk-glow" gradientUnits="userSpaceOnUse" cx="64" cy="68" r="44"><stop offset="0" stop-color="#a48cff" stop-opacity="0.5"/><stop offset="0.6" stop-color="#7a5cf0" stop-opacity="0.16"/><stop offset="1" stop-color="#7a5cf0" stop-opacity="0"/></radialGradient>
+<linearGradient id="sk-rim" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#b87818"/><stop offset="0.5" stop-color="#f0bd52"/><stop offset="1" stop-color="#fff0a8"/></linearGradient>
+<linearGradient id="sk-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05021c" stop-opacity="0.75"/><stop offset="0.4" stop-color="#05021c" stop-opacity="0"/></linearGradient>
+<path id="sk-shape" d="M45.8 39.9L60.4 13.6Q64 7 67.6 13.6L82.2 39.9L82.2 39.9L111.8 45.6Q119.2 47.1 114 52.6L93.5 74.6L93.5 74.6L97.2 104.5Q98.1 111.9 91.3 108.7L64 96L64 96L36.7 108.7Q29.9 111.9 30.8 104.5L34.5 74.6L34.5 74.6L14 52.6Q8.8 47.1 16.2 45.6L45.8 39.9Z"/>
+<clipPath id="sk-clip"><use href="#sk-shape"/></clipPath>
+</defs>
+<use href="#sk-shape" fill="#12072f" stroke="#12072f" stroke-width="9" stroke-linejoin="round"/>
+<use href="#sk-shape" fill="url(#sk-well)"/>
+<g clip-path="url(#sk-clip)">
+<circle cx="64" cy="68" r="44" fill="url(#sk-glow)"/>
+<use href="#sk-shape" fill="none" stroke="url(#sk-shade)" stroke-width="16" stroke-linejoin="round"/>
+</g>
+<use href="#sk-shape" fill="none" stroke="url(#sk-rim)" stroke-width="3.2" stroke-linejoin="round"/>
+</svg>

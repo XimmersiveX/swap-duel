@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="ic-fill" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#e8f8ff" stop-opacity="0.34"/><stop offset="0.5" stop-color="#a8dcff" stop-opacity="0.2"/><stop offset="1" stop-color="#6fb8f5" stop-opacity="0.3"/></linearGradient>
+<radialGradient id="ic-frost" cx="0.5" cy="0.5" r="0.72"><stop offset="0.6" stop-color="#fff" stop-opacity="0"/><stop offset="0.85" stop-color="#eaf8ff" stop-opacity="0.4"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></radialGradient>
+<linearGradient id="ic-rim" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="0.5" stop-color="#cfeeff" stop-opacity="0.6"/><stop offset="1" stop-color="#8fd0ff" stop-opacity="0.8"/></linearGradient>
+<path id="ic-shape" d="M22 6H106Q122 6 122 22V106Q122 122 106 122H22Q6 122 6 106V22Q6 6 22 6Z"/>
+<clipPath id="ic-clip"><use href="#ic-shape"/></clipPath>
+</defs>
+<g clip-path="url(#ic-clip)">
+<rect width="128" height="128" fill="url(#ic-fill)"/>
+<rect width="128" height="128" fill="url(#ic-frost)"/>
+<path d="M-6 58L58 -6H84L-6 84Z" fill="#fff" opacity="0.14"/>
+<path d="M-6 100L100 -6H110L-6 110Z" fill="#fff" opacity="0.1"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 44L22 40L30 28L27 6M22 40L34 47M30 28L42 24" stroke-opacity="0.8" stroke-width="2"/>
+<path d="M122 78L104 84L98 98L103 122M104 84L92 80M98 98L86 103" stroke-opacity="0.8" stroke-width="2"/>
+<path d="M88 6L92 20L106 26L122 22M92 20L84 28" stroke-opacity="0.6" stroke-width="1.6"/>
+<path d="M6 92L18 98L22 110L16 122M18 98L28 96" stroke-opacity="0.6" stroke-width="1.6"/>
+</g>
+<g fill="#fff">
+<circle cx="14" cy="14" r="9" opacity="0.5"/><circle cx="114" cy="114" r="10" opacity="0.45"/>
+<circle cx="113" cy="13" r="6" opacity="0.4"/><circle cx="14" cy="114" r="7" opacity="0.4"/>
+<circle cx="40" cy="12" r="2.5" opacity="0.8"/><circle cx="12" cy="62" r="2" opacity="0.8"/><circle cx="116" cy="50" r="2.5" opacity="0.8"/><circle cx="70" cy="116" r="2.5" opacity="0.8"/><circle cx="52" cy="118" r="1.5" opacity="0.8"/><circle cx="118" cy="66" r="1.5" opacity="0.8"/>
+</g>
+<use href="#ic-shape" fill="none" stroke="url(#ic-rim)" stroke-width="9" stroke-linejoin="round"/>
+<path d="M14 40V24Q14 14 24 14H52" fill="none" stroke="#fff" stroke-opacity="0.95" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<use href="#ic-shape" fill="none" stroke="#4a9ae0" stroke-opacity="0.75" stroke-width="2" stroke-linejoin="round"/>
+</svg>

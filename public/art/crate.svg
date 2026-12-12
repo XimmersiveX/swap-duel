@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="cr-frame" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#f3c184"/><stop offset="0.4" stop-color="#d9964f"/><stop offset="1" stop-color="#a8642c"/></linearGradient>
+<linearGradient id="cr-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8642c"/><stop offset="1" stop-color="#7d4419"/></linearGradient>
+<linearGradient id="cr-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.6" stop-color="#3d1f08" stop-opacity="0"/><stop offset="1" stop-color="#3d1f08" stop-opacity="0.4"/></linearGradient>
+<path id="cr-shape" d="M18 8H110Q119 8 119 17V105Q119 114 110 114H18Q9 114 9 105V17Q9 8 18 8Z"/>
+<clipPath id="cr-clip"><use href="#cr-shape"/></clipPath>
+</defs>
+<use href="#cr-shape" y="4" fill="#3d1f08" stroke="#3d1f08" stroke-width="5" stroke-linejoin="round"/>
+<g clip-path="url(#cr-clip)">
+<rect width="128" height="128" fill="url(#cr-frame)"/>
+<rect x="26" y="25" width="76" height="72" fill="url(#cr-panel)"/>
+<path d="M45 25V97M64 25V97M83 25V97" stroke="#5a2f10" stroke-width="2.5"/>
+<path d="M47.5 27V97M66.5 27V97M85.5 27V97" stroke="#d9964f" stroke-opacity="0.35" stroke-width="1.5"/>
+<path d="M33 40V58M38 70V88M53 34V52M57 66V80M72 44V60M76 74V90M91 32V46M95 60V82" stroke="#5a2f10" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="26" y="25" width="76" height="8" fill="#3d1f08" opacity="0.38"/>
+<rect x="26" y="25" width="7" height="72" fill="#3d1f08" opacity="0.25"/>
+<polygon points="26,25 39,25 102,84 102,97 89,97 26,38" fill="url(#cr-frame)" stroke="#5a2f10" stroke-width="3" stroke-linejoin="round"/>
+<path d="M30 28.5L98 92.5" stroke="#fff" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+<rect x="26" y="25" width="76" height="72" fill="none" stroke="#5a2f10" stroke-width="3"/>
+<path d="M9 25H26M102 25H119M9 97H26M102 97H119" stroke="#8a4f1e" stroke-width="2"/>
+<path d="M34 15H58M70 18H96M36 104H52M66 107H98M15.5 40V62M19 70V88M109 36V54M112.5 62V86" stroke="#b3743a" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/>
+<rect width="128" height="128" fill="url(#cr-shade)"/>
+<path d="M13 109V18Q13 12 19 12H114" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+<path d="M115 20V104Q115 110 109 110H20" fill="none" stroke="#3d1f08" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="17.5" cy="16.5" r="3.5" fill="#4a2a12"/><circle cx="16.5" cy="15.5" r="1.3" fill="#f3c184"/>
+<circle cx="110.5" cy="16.5" r="3.5" fill="#4a2a12"/><circle cx="109.5" cy="15.5" r="1.3" fill="#f3c184"/>
+<circle cx="110.5" cy="105.5" r="3.5" fill="#4a2a12"/><circle cx="109.5" cy="104.5" r="1.3" fill="#f3c184"/>
+<circle cx="17.5" cy="105.5" r="3.5" fill="#4a2a12"/><circle cx="16.5" cy="104.5" r="1.3" fill="#f3c184"/>
+
+</g>
+<use href="#cr-shape" fill="none" stroke="#3d1f08" stroke-width="5" stroke-linejoin="round"/>
+</svg>

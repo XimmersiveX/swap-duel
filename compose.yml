@@ -1,0 +1,23 @@
+# Your own Swap Duel server with Docker: `docker compose up -d --build`, then open
+# http://<this machine's address>:8787 on phones on the same network. Settings come from .env
+# (.env.example lists them); README: "Run your own server".
+services:
+  game:
+    build: .
+    restart: unless-stopped
+    init: true
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Inside the container the server always listens on 8787; PORT in .env picks the port outside.
+      PORT: 8787
+      HOST: 0.0.0.0
+      # Rooms, friends and challenges survive a restart or an update, kept in the volume below.
+      ROOMS_FILE: /data/rooms.json
+    volumes:
+      - rooms:/data
+    ports:
+      - ${PORT:-8787}:8787
+volumes:
+  rooms:

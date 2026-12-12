@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="72" viewBox="-2 -2 100 72">
+<defs>
+<linearGradient id="cr-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c4"/><stop offset="0.3" stop-color="#ffe074"/><stop offset="0.7" stop-color="#f0b03c"/><stop offset="1" stop-color="#c98318"/></linearGradient>
+<linearGradient id="cr-band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd35a"/><stop offset="1" stop-color="#b87214"/></linearGradient>
+<radialGradient id="cr-ruby" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffb3c4"/><stop offset="0.45" stop-color="#ff3d6e"/><stop offset="1" stop-color="#a80f48"/></radialGradient>
+<radialGradient id="cr-aqua" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#e2fbff"/><stop offset="0.5" stop-color="#58c8ff"/><stop offset="1" stop-color="#1f62d0"/></radialGradient>
+</defs>
+<path d="M12 62L5 23L29 39L48 8L67 39L91 23L84 62Z" fill="url(#cr-gold)" stroke="#12072f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M12 62L5 23L29 39L48 8L67 39L91 23L84 62Z" fill="none" stroke="#fff8d2" stroke-opacity="0.75" stroke-width="1.6" stroke-linejoin="round" transform="translate(48 37) scale(0.86) translate(-48 -36)"/>
+<path d="M48 8L67 39L91 23L84 62H48Z" fill="#b06a10" opacity="0.22"/>
+<rect x="11" y="50" width="74" height="15" rx="5" fill="url(#cr-band)" stroke="#12072f" stroke-width="5" stroke-linejoin="round"/>
+<rect x="15" y="52.5" width="66" height="3" rx="1.5" fill="#fff6c4" opacity="0.8"/>
+<circle cx="7" cy="21" r="7" fill="url(#cr-aqua)" stroke="#12072f" stroke-width="3.6"/>
+<circle cx="89" cy="21" r="7" fill="url(#cr-aqua)" stroke="#12072f" stroke-width="3.6"/>
+<circle cx="48" cy="9" r="8" fill="url(#cr-ruby)" stroke="#12072f" stroke-width="3.6"/>
+<path d="M48 31L56 42L48 53L40 42Z" fill="url(#cr-ruby)" stroke="#12072f" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M48 34L52.5 41.5H43.5Z" fill="#fff" opacity="0.6"/>
+<circle cx="26" cy="57.5" r="3.2" fill="url(#cr-aqua)" stroke="#12072f" stroke-width="2"/>
+<circle cx="70" cy="57.5" r="3.2" fill="url(#cr-aqua)" stroke="#12072f" stroke-width="2"/>
+<circle cx="46" cy="6" r="1.8" fill="#fff" opacity="0.9"/>
+</svg>

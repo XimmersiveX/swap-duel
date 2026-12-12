@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="hx-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d2ffb0"/><stop offset="0.45" stop-color="#62d84a"/><stop offset="1" stop-color="#239a2a"/></linearGradient>
+<linearGradient id="hx-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b5f0ff"/><stop offset="0.45" stop-color="#4aa8ff"/><stop offset="1" stop-color="#2a62dc"/></linearGradient>
+<linearGradient id="hx-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbd6"/><stop offset="0.4" stop-color="#ffd84a"/><stop offset="1" stop-color="#e58a10"/></linearGradient>
+<linearGradient id="hx-base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c4"/><stop offset="0.5" stop-color="#f0bd52"/><stop offset="1" stop-color="#b87818"/></linearGradient>
+</defs>
+<g stroke="#12072f" stroke-width="2.400" stroke-linejoin="round">
+<rect x="8" y="35" width="14" height="24" rx="4" fill="url(#hx-green)"/>
+<rect x="25" y="24" width="14" height="35" rx="4" fill="url(#hx-blue)"/>
+<rect x="42" y="11" width="14" height="48" rx="4" fill="url(#hx-gold)"/>
+</g>
+<g fill="#fff" opacity="0.5">
+<rect x="10.800" y="38" width="3.400" height="14" rx="1.700"/>
+<rect x="27.800" y="27" width="3.400" height="24" rx="1.700"/>
+<rect x="44.800" y="14" width="3.400" height="36" rx="1.700"/>
+</g>
+<rect x="4" y="55" width="56" height="7" rx="3.500" fill="#7a4a14" stroke="#12072f" stroke-width="2.400"/>
+<rect x="4" y="52.500" width="56" height="7" rx="3.500" fill="url(#hx-base)" stroke="#12072f" stroke-width="2.400"/>
+<path d="M17 6Q18.700 14.300 27 16Q18.700 17.700 17 26Q15.300 17.700 7 16Q15.300 14.300 17 6Z" fill="#fff6c4" stroke="#12072f" stroke-width="2" stroke-linejoin="round"/>
+<path d="M17 10.500Q18 15 22.500 16Q18 17 17 21.500Q16 17 11.500 16Q16 15 17 10.500Z" fill="#ffd84a"/>
+</svg>

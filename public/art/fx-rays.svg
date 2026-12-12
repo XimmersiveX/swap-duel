@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+<radialGradient id="ry" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="128"><stop offset="0" stop-color="#fff"/><stop offset="0.3" stop-color="#fff" stop-opacity="0.75"/><stop offset="0.7" stop-color="#fff" stop-opacity="0.28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ry-core"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="url(#ry)">
+<polygon points="134.0,128.0 253.5,117.3 253.5,138.7"/>
+<polygon points="133.5,130.3 215.0,158.0 210.7,168.2"/>
+<polygon points="132.2,132.2 224.3,209.2 209.2,224.3"/>
+<polygon points="130.3,133.5 168.2,210.7 158.0,215.0"/>
+<polygon points="128.0,134.0 138.7,253.5 117.3,253.5"/>
+<polygon points="125.7,133.5 98.0,215.0 87.8,210.7"/>
+<polygon points="123.8,132.2 46.8,224.3 31.7,209.2"/>
+<polygon points="122.5,130.3 45.3,168.2 41.0,158.0"/>
+<polygon points="122.0,128.0 2.5,138.7 2.5,117.3"/>
+<polygon points="122.5,125.7 41.0,98.0 45.3,87.8"/>
+<polygon points="123.8,123.8 31.7,46.8 46.8,31.7"/>
+<polygon points="125.7,122.5 87.8,45.3 98.0,41.0"/>
+<polygon points="128.0,122.0 117.3,2.5 138.7,2.5"/>
+<polygon points="130.3,122.5 158.0,41.0 168.2,45.3"/>
+<polygon points="132.2,123.8 209.2,31.7 224.3,46.8"/>
+<polygon points="133.5,125.7 210.7,87.8 215.0,98.0"/>
+</g>
+<circle cx="128" cy="128" r="46" fill="url(#ry-core)"/>
+</svg>

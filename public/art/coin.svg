@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="cn-rim" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#fff8b8"/><stop offset="0.35" stop-color="#ffd42a"/><stop offset="0.75" stop-color="#f2a100"/><stop offset="1" stop-color="#b86a00"/></linearGradient>
+<linearGradient id="cn-face" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#f7b414"/><stop offset="0.5" stop-color="#ffcf33"/><stop offset="1" stop-color="#ffe680"/></linearGradient>
+<linearGradient id="cn-gem" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#fffbd6"/><stop offset="0.5" stop-color="#ffd42a"/><stop offset="1" stop-color="#e08a00"/></linearGradient>
+<radialGradient id="cn-spec"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="cn-clip"><circle cx="64" cy="62" r="50"/></clipPath>
+</defs>
+<circle cx="64" cy="66" r="50" fill="#6e3a00" stroke="#6e3a00" stroke-width="5"/>
+<circle cx="64" cy="62" r="50" fill="url(#cn-rim)"/>
+<path d="M104.5 62L110 62M103.1 72.5L108.4 73.9M99.1 82.2L103.8 85M92.6 90.6L96.5 94.5M84.2 97.1L87 101.8M74.5 101.1L75.9 106.4M64 102.5L64 108M53.5 101.1L52.1 106.4M43.8 97.1L41 101.8M35.4 90.6L31.5 94.5M28.9 82.2L24.2 85M24.9 72.5L19.6 73.9M23.5 62L18 62M24.9 51.5L19.6 50.1M28.9 41.8L24.2 39M35.4 33.4L31.5 29.5M43.7 26.9L41 22.2M53.5 22.9L52.1 17.6M64 21.5L64 16M74.5 22.9L75.9 17.6M84.2 26.9L87 22.2M92.6 33.4L96.5 29.5M99.1 41.7L103.8 39M103.1 51.5L108.4 50.1" stroke="#a85e00" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<circle cx="64" cy="63.5" r="36" fill="#a85e00"/>
+<circle cx="64" cy="62" r="36" fill="url(#cn-face)" stroke="#a85e00" stroke-width="2.5"/>
+<path d="M33 76A34 34 0 0 0 95 76" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" transform="rotate(-25 64 62)"/>
+<g stroke="#8a4a00" stroke-width="3.5" stroke-linejoin="round">
+<polygon points="52,42 76,42 88,55 64,86 40,55" fill="#8a4a00" transform="translate(0 2.5)"/>
+<polygon points="52,42 76,42 88,55 64,86 40,55" fill="url(#cn-gem)"/>
+</g>
+<polygon points="40,55 52,42 55,55" fill="#fff" opacity="0.55"/>
+<polygon points="52,42 64,42 55,55" fill="#fff" opacity="0.3"/>
+<polygon points="76,42 88,55 73,55" fill="#a85e00" opacity="0.3"/>
+<polygon points="73,55 88,55 64,86" fill="#a85e00" opacity="0.4"/>
+<polygon points="40,55 55,55 64,86" fill="#fff" opacity="0.25"/>
+<path d="M40 55H88M52 42L55 55L64 86L73 55L76 42M64 42L55 55M64 42L73 55" fill="none" stroke="#8a4a00" stroke-opacity="0.75" stroke-width="1.8" stroke-linejoin="round"/>
+<g clip-path="url(#cn-clip)">
+<ellipse cx="37" cy="33" rx="16" ry="7" transform="rotate(-42 37 33)" fill="url(#cn-spec)" opacity="0.9"/>
+<circle cx="23" cy="56" r="3.5" fill="url(#cn-spec)" opacity="0.85"/>
+</g>
+<circle cx="64" cy="62" r="50" fill="none" stroke="#6e3a00" stroke-width="5"/>
+</svg>
