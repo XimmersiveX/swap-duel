@@ -26,6 +26,7 @@ import { dayAt } from '../logic/daily';
 import { faceSvg } from './face';
 import { isRoomCode } from '../net/protocol';
 import { resumeLevel, rulesOf } from '../logic/resume';
+import { updateOffered, updateWaiting } from './update';
 
 
 const save = load();
@@ -427,6 +428,7 @@ async function boot() {
     if (document.visibilityState === 'visible') {
       versus.wake();
       friends.open();
+      offerUpdate();
     } else friends.close();
   });
   if (document.visibilityState === 'visible') friends.open();
@@ -452,6 +454,23 @@ async function boot() {
   if ('serviceWorker' in navigator && import.meta.env.PROD) {
     navigator.serviceWorker.register('sw.js').catch(() => undefined);
   }
+  offerUpdate();
+}
+
+/**
+ * When a newer version is out, offers to load it, but only while nothing is in play (no level, no
+ * match, no card up): otherwise going home asks again.
+ */
+function offerUpdate() {
+  void updateWaiting().then((waiting) => {
+    if (!waiting || game || versus?.active || modalOpen()) return;
+    updateOffered();
+    modal(
+      `<h2 class="outline">New version</h2><div class="sub">An update to Swap Duel is ready.</div>
+      <div class="row"><button class="btn btn-ghost" data-act="later">Later</button><button class="btn" data-act="update">Update</button></div>`,
+      { update: () => location.reload() },
+    );
+  });
 }
 
 // --- home ----------------------------------------------------------------------------------------
@@ -483,6 +502,7 @@ function showHome() {
   home.paint();
   // A friend asked to play during the level just left.
   versus?.idle();
+  offerUpdate();
 }
 
 /** The world map, behind Play: where leaving a level leads. Back from it goes home. */

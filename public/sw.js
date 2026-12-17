@@ -27,6 +27,8 @@ function keep(key, res) {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  // Which build is newest (src/client/update.ts): always the network's answer, never a cached one.
+  if (new URL(req.url).pathname.endsWith('/version.json')) return;
   if (req.mode === 'navigate') {
     e.respondWith(
       fetch(req)

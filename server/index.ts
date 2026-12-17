@@ -82,7 +82,13 @@ async function serve(rawUrl: string, acceptEncoding: string | string[], res: imp
     info = await stat(path).catch(() => null);
   }
   if (!info) {
-    // Unknown paths get the game (room links are ?room=, but be forgiving).
+    // A missing file is a 404: a page from before a ship asking for its old bundle must not get the game
+    // page instead (kept a year as that bundle, it would leave the phone blank).
+    if (extname(url.pathname)) {
+      res.writeHead(404, { 'cache-control': 'no-cache' }).end();
+      return;
+    }
+    // Other unknown paths get the game (room links are ?room=, but be forgiving).
     path = join(DIST, 'index.html');
     info = await stat(path);
   }
